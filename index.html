@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinanceFlow Elite v8.0 - Control Total</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1 class="logo">💎 FinanceFlow Elite</h1>
+        <button class="theme-btn" id="themeBtn" onclick="toggleTheme()">🌙</button>
+    </header>
+
+    <div class="month-nav glass-panel">
+        <div class="nav-group">
+            <button onclick="changeMonth(-1)" class="nav-btn-alt">Mes ❮❮</button>
+            <button onclick="changeDay(-1)" class="nav-btn">❮</button>
+        </div>
+        
+        <div class="date-picker-container">
+            <input type="date" id="date-input" class="hidden-date-input">
+            <h2 id="current-date-display" title="Click para abrir calendario">Cargando fecha...</h2>
+        </div>
+
+        <div class="nav-group">
+            <button onclick="changeDay(1)" class="nav-btn">❯</button>
+            <button onclick="changeMonth(1)" class="nav-btn-alt">❯❯ Mes</button>
+        </div>
+    </div>
+
+    <div class="kpi-row">
+        <div class="kpi-card highlight-card">
+            <span class="kpi-label">💰 CAJA TOTAL (HISTÓRICO)</span>
+            <div class="kpi-value" id="kpi-total-global">$0</div>
+        </div>
+        <div class="kpi-card">
+            <span class="kpi-label">➕ INGRESOS DEL DÍA</span>
+            <div class="kpi-value income-text" id="kpi-in">$0</div>
+        </div>
+        <div class="kpi-card">
+            <span class="kpi-label">➖ EGRESOS DEL DÍA</span>
+            <div class="kpi-value expense-text" id="kpi-out">$0</div>
+        </div>
+        <div class="kpi-card" style="border: 2px solid var(--accent);">
+            <span class="kpi-label">📊 BALANCE DEL MES ACUM.</span>
+            <div class="kpi-value" id="kpi-balance-month">$0</div>
+        </div>
+    </div>
+
+    <div class="db-grid">
+        <aside class="glass-panel form-section">
+            <h3>Nueva Operación</h3>
+            <div class="form-group">
+                <label>Descripción</label>
+                <input type="text" id="desc" placeholder="Ej: Venta, Compra, Inversión...">
+            </div>
+            <div class="form-group">
+                <label>Monto</label>
+                <input type="number" id="amt" placeholder="0.00">
+            </div>
+            <div class="form-group">
+                <label>Categoría</label>
+                <select id="cat">
+                    <option value="Ingresos">💰 Ingresos</option>
+                    <option value="Egresos">📉 Egresos</option>
+                    <option value="FCI">📈 FCI (Inversión)</option>
+                </select>
+            </div>
+            <button class="btn-add" id="addBtn">Registrar en Fecha Actual</button>
+            <button class="btn-clear" id="clearBtn">Limpiar Todo el Historial</button>
+        </aside>
+
+        <main class="charts-col">
+            <div class="chart-container"><canvas id="lineChart"></canvas></div>
+            <div class="chart-container"><canvas id="pieChart"></canvas></div>
+        </main>
+
+        <div class="glass-panel history-panel">
+            <h3>Movimientos del Día</h3>
+            <div id="list" class="transaction-list"></div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
